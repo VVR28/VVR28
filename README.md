@@ -1,27 +1,14 @@
-# Hallo 👋
+# Servus 👋
 
 Ich bin **Valentin**.
 
-Ich mache eine Ausbildung zum **Fachinformatiker für Anwendungsentwicklung** in Ingolstadt. Ich lerne gerade Python, JavaScript und Django und bringe mir nebenbei objektorientierte Programmierung und sauberen Backend-Aufbau bei.
+Ich mache eine Ausbildung zum **Fachinformatiker für Anwendungsentwicklung** in Ingolstadt. Ich lerne gerade Python, JavaScript und Django und bringe mir nebenbei objektorientierte Programmierung und sauberen Backend-Aufbau bei Audi.
 
-## Woran ich gerade arbeite
+## Was ich mache
 
-In meiner Ausbildung entwickle ich eine Web-Anwendung mit Django für die Fahrzeugverwaltung und die Abläufe in der Werkstatt. Dazu gehören zum Beispiel:
-
-- Verwaltung von Fahrzeugen und Fahrzeuggruppen
-- Transporte, Elektrik und Messtechnik
-- Aufgaben, Importe und Exporte
-- Benutzerverwaltung mit Rechten, die auch im Backend geprüft werden
-- Hell- und Dunkelmodus
-
-Privat beschäftige ich mich mit lokalen KI-Modellen und teste, wie gut sie sich auf eigener Hardware zum Programmieren eignen.
-
-## Womit ich arbeite
-
-**Sprachen:** Python, JavaScript, HTML, CSS, SQL  
-**Frameworks:** Django  
-**Tools:** Git, VS Code, PowerShell, Power Automate  
-**System:** Windows und Linux (CachyOS)
+**Sprachen:** Python, JavaScript, SQL und Java 
+**Frameworks:** Django
+**Tools:** Git, VS Code, PowerShell, Power Automate
 
 ## Was ich als Nächstes lernen will
 
