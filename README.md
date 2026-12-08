@@ -25,10 +25,10 @@ Privat beschäftige ich mich mit lokalen KI-Modellen und teste, wie gut sie sich
 
 ## Was ich als Nächstes lernen will
 
-- Tests schreiben und automatisieren
+- LLM Hosten und verwalten
 - Anwendungen sauber deployen und hosten
-- Mehr Erfahrung mit JavaScript im Frontend
+- Mehr Erfahrung in anderen Sprachen (C++, Rust)
 
 ## Kontakt
 
-Schreib mir gern über GitHub, wenn du Fragen hast oder dich austauschen willst.
+Teams oder Mail
