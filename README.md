@@ -1,12 +1,34 @@
-### Valentin von Roy
+# Hallo 👋
 
-Apprentice developer based in Ingolstadt, Germany.
-I mostly write Python and build internal web tools with Django.
+Ich bin **Valentin**.
 
-**Currently**
-- Building a Django app for vehicle management and workshop workflows
-- Running local LLMs on my own hardware
-- Learning OOP and backend architecture properly
+Ich mache eine Ausbildung zum **Fachinformatiker für Anwendungsentwicklung** in Ingolstadt. Ich lerne gerade Python, JavaScript und Django und bringe mir nebenbei objektorientierte Programmierung und sauberen Backend-Aufbau bei.
 
-**Stack**
-Python · Django · SQLite · HTML/CSS · JavaScript · Git · Linux
+## Woran ich gerade arbeite
+
+In meiner Ausbildung entwickle ich eine Web-Anwendung mit Django für die Fahrzeugverwaltung und die Abläufe in der Werkstatt. Dazu gehören zum Beispiel:
+
+- Verwaltung von Fahrzeugen und Fahrzeuggruppen
+- Transporte, Elektrik und Messtechnik
+- Aufgaben, Importe und Exporte
+- Benutzerverwaltung mit Rechten, die auch im Backend geprüft werden
+- Hell- und Dunkelmodus
+
+Privat beschäftige ich mich mit lokalen KI-Modellen und teste, wie gut sie sich auf eigener Hardware zum Programmieren eignen.
+
+## Womit ich arbeite
+
+**Sprachen:** Python, JavaScript, HTML, CSS, SQL  
+**Frameworks:** Django  
+**Tools:** Git, VS Code, PowerShell, Power Automate  
+**System:** Windows und Linux (CachyOS)
+
+## Was ich als Nächstes lernen will
+
+- Tests schreiben und automatisieren
+- Anwendungen sauber deployen und hosten
+- Mehr Erfahrung mit JavaScript im Frontend
+
+## Kontakt
+
+Schreib mir gern über GitHub, wenn du Fragen hast oder dich austauschen willst.
